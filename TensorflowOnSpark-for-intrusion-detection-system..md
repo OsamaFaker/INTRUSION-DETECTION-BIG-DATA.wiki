@@ -13,3 +13,4 @@ BigDL is a distributed deep learning library for Apache Spark; with BigDL, users
 # introduction of BigDL
 (https://bigdl-project.github.io/master/#getting-started/)
 # deep neural network on KDD dataset
+(https://github.com/jeffheaton/t81_558_deep_learning/blob/master/tf_kdd99.ipynb)
