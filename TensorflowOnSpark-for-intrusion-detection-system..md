@@ -13,4 +13,4 @@ BigDL is a distributed deep learning library for Apache Spark; with BigDL, users
 # introduction of BigDL
 (https://bigdl-project.github.io/master/#getting-started/)
 # deep neural network on KDD dataset
-(t81_558_deep_learning/tf_kdd99.ipynb)
+(https://github.com/OsamaFaker/INTRUSION-DETECTION-BIG-DATA/wiki/TensorflowOnSpark-for-intrusion-detection-system./_edit)
